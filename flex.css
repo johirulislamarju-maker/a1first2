@@ -1,0 +1,15 @@
+div{height:100px;
+    width: 100px;
+}
+#one{background-color: black;
+    height: 800px;
+    width: 700px;
+    border:5px solid red;
+}
+#box1{background-color: blanchedalmond;}
+#box2{background-color: aquamarine;}
+#box3{background-color: brown;}
+#box4{background-color: rgb(43, 226, 76);
+    height: 70px;
+    width: 40px;
+}
